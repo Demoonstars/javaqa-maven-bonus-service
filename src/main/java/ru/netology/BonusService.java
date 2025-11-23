@@ -2,8 +2,8 @@ package ru.netology;
 
 public class BonusService {
     public int calculate(int amount, boolean registered) {
-        int percent = registered ? 3 : 1;
-        int bonus = amount * percent / 100;
+        int Percent = registered ? 3 : 1;
+        int bonus = amount * Percent / 100;
 
         if (bonus > 500) {
             bonus = 500;
